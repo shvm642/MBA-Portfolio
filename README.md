@@ -22,3 +22,8 @@ No build step, framework, or third-party libraries required.
 
 ## Featured case study
 The website includes a Naturals Salon business strategy case study card and a link to `case-studies/bsmart-naturals-salon-submission.pdf`. This 3-page PDF contains BSmart app screenshots of the assignment prompt and successful submission, **not the 12-slide presentation itself**. If the original presentation is available, replace this PDF or add a second link for the completed slides.
+
+## Social Services and visual refresh
+- Social Services features participation in a blood donation camp as a helper and donor, with the supplied photo at `assets/blood-donation-camp.jpg`.
+- Navy, emerald and white theme with system sans-serif body typography and Georgia display headings; no external font dependencies.
+- Responsive navigation, keyboard focus states and reduced-motion support.
